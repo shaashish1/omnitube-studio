@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OmniTube Studio AI — Autonomous YouTube Video Production</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div style="display:flex;flex-direction:column;">
+
+    <!-- Nav -->
+    <div style="background:#081F19;color:#FFFCF5;border-bottom:1px solid rgba(226,196,101,.2)">
+      <div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;min-height:76px;padding-top:10px;padding-bottom:10px;">
+        <div style="display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:24px;">
+          <span class="gold" style="width:34px;height:34px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#0F2A22" aria-hidden="true"><path d="M6 4l14 8-14 8z"></path></svg>
+          </span>
+          OmniTube Studio
+        </div>
+        <nav aria-label="Site" style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-size:15px;font-weight:500;">
+          <a href="#how" style="color:#D3D9CF;text-decoration:none;">How it works</a>
+          <a href="#inside" style="color:#D3D9CF;text-decoration:none;">What&apos;s inside</a>
+          <a href="#pricing" style="color:#D3D9CF;text-decoration:none;">Pricing</a>
+          <a href="#download" style="color:#D3D9CF;text-decoration:none;">Download</a>
+          <a href="#faq" style="color:#D3D9CF;text-decoration:none;">FAQ</a>
+          <a href="#checkout" class="cta" style="height:44px;padding:0 18px;font-size:15px;">Start free trial</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <section style="background:#081F19;color:#FFFCF5;min-height:640px;display:flex;align-items:center;padding:80px 0 88px;position:relative;overflow:hidden;">
+      <div aria-hidden="true" style="position:absolute;inset:auto -200px -300px auto;width:720px;height:720px;border-radius:50%;background:radial-gradient(closest-side,rgba(226,196,101,.18),rgba(226,196,101,0))"></div>
+      <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:48px;align-items:center;position:relative;">
+        <div style="display:flex;flex-direction:column;gap:24px;min-width:0;">
+          <span class="eyebrow" style="color:#E2C465;">The AI side hustle that runs on your own laptop</span>
+          <h1 style="font-size:70px;line-height:1.0;">Twenty finished YouTube videos a day. One click. Zero editing.</h1>
+          <p style="font-size:19px;color:#D3D9CF;max-width:560px;">OmniTube Studio is a Windows app that turns your Gemini Pro account and your GPU into a fully automated video studio: topic, script, NotebookLM-style explainer or podcast, 4K edit, thumbnail, subscribe watermark — delivered to your Google Drive, ready to upload.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="#checkout" class="cta">Start 7-day free trial</a>
+            <a href="#how" class="ghost">See the pipeline</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:20px;color:#BFC9BE;font-size:14px;">
+            <span>Card required · cancel anytime</span>
+            <span>Windows · NVIDIA GPU</span>
+            <span>Hindi &amp; English</span>
+          </div>
+        </div>
+
+        <!-- Product glimpse -->
+        <div aria-hidden="true" style="background:#0F2A22;border:1px solid rgba(226,196,101,.25);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 40px 90px rgba(0,0,0,.5);min-width:0;max-width:100%;">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+            <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:600;">Launch · 9 channels</span>
+            <span class="mono" style="color:#E2C465;">22 videos queued</span>
+          </div>
+          <div class="glimpse-chips" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;">
+            <div style="background:rgba(226,196,101,.10);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;"><div style="display:flex;align-items:center;gap:8px;"><span style="width:22px;height:22px;border-radius:6px;background:#C9A43A;color:#0F2A22;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">H</span><span style="font-size:13px;font-weight:600;">Healorithm</span></div><div style="display:flex;gap:4px;"><span style="height:6px;flex:1;border-radius:3px;background:#E2C465;"></span><span style="height:6px;flex:1;border-radius:3px;background:#E2C465;"></span><span style="height:6px;flex:1;border-radius:3px;background:rgba(255,255,255,.15);"></span></div></div>
+            <div style="background:rgba(226,196,101,.10);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;"><div style="display:flex;align-items:center;gap:8px;"><span style="width:22px;height:22px;border-radius:6px;background:#A3309B;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">S</span><span style="font-size:13px;font-weight:600;">Spiritual</span></div><div style="display:flex;gap:4px;"><span style="height:6px;flex:1;border-radius:3px;background:#E2C465;"></span><span style="height:6px;flex:1;border-radius:3px;background:#E2C465;"></span><span style="height:6px;flex:1;border-radius:3px;background:#E2C465;"></span></div></div>
+            <div style="background:rgba(226,196,101,.10);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;"><div style="display:flex;align-items:center;gap:8px;"><span style="width:22px;height:22px;border-radius:6px;background:#7A5D0F;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">C</span><span style="font-size:13px;font-weight:600;">CryptoGyani</span></div><div style="display:flex;gap:4px;"><span style="height:6px;flex:1;border-radius:3px;background:#E2C465;"></span><span style="height:6px;flex:1;border-radius:3px;background:rgba(255,255,255,.15);"></span><span style="height:6px;flex:1;border-radius:3px;background:rgba(255,255,255,.15);"></span></div></div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:6px;background:#081F19;border-radius:12px;padding:14px;" class="mono">
+            <div style="color:#8FD9A8;">✓ Trend AI topic · script 1,842 words</div>
+            <div style="color:#8FD9A8;">✓ Gemini Pro render · 4K NVENC master</div>
+            <div style="color:#8FD9A8;">✓ thumbnail + subscribe watermark</div>
+            <div style="color:#8FD9A8;">✓ Drive / spiritual / 2026-11-30_gita.mp4</div>
+            <div style="color:#9AA69C;">rendering next: Healorithm · Explainer 4K ▍</div>
+          </div>
+          <div class="gold" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:12px;color:#0F2A22;font-weight:700;">Launch 22 videos in background</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof bar -->
+    <section style="background:#F4EFE3;border-bottom:1px solid #E2DBC8;">
+      <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px;padding:36px 24px;">
+        <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;line-height:1;">9</div><div style="color:#5E6A5F;">channels the founder runs on one laptop, every day</div></div>
+        <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;line-height:1;">20+</div><div style="color:#5E6A5F;">finished videos a day on a single machine</div></div>
+        <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;line-height:1;">6</div><div style="color:#5E6A5F;">formats: Explainer 4K, Cinematic, Shorts, Podcast, Meditation, 8K upscale</div></div>
+        <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;line-height:1;">0</div><div style="color:#5E6A5F;">hours of editing — the pipeline is end-to-end automated</div></div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" style="padding:104px 0;">
+      <div class="wrap" style="display:flex;flex-direction:column;gap:44px;">
+        <div style="display:flex;flex-direction:column;gap:12px;max-width:680px;">
+          <span class="eyebrow">How it works</span>
+          <h2 style="font-size:50px;line-height:1.06;">From a blank channel to a Drive full of videos, without touching an editor.</h2>
+          <p style="color:#5E6A5F;font-size:18px;">Every job runs as a background service on your PC. Close the app, go to work, come back to finished videos.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px;">
+          <div class="card"><span class="mono" style="color:#8A6A14;">01</span><h3 style="font-size:24px;">Add a channel</h3><p style="color:#5E6A5F;">Name, niche, language, logo, Drive folder. Clone it for the next one.</p></div>
+          <div class="card"><span class="mono" style="color:#8A6A14;">02</span><h3 style="font-size:24px;">Trend AI picks topics</h3><p style="color:#5E6A5F;">Reads your niche and the day&apos;s trends — or you type a topic.</p></div>
+          <div class="card"><span class="mono" style="color:#8A6A14;">03</span><h3 style="font-size:24px;">Gemini Pro renders</h3><p style="color:#5E6A5F;">Sourced script, then a NotebookLM-style explainer or a two-host podcast.</p></div>
+          <div class="card"><span class="mono" style="color:#8A6A14;">04</span><h3 style="font-size:24px;">Your GPU finishes</h3><p style="color:#5E6A5F;">4K NVENC master, colour LUT, thumbnail, subscribe watermark, intro and CTA.</p></div>
+          <div class="card"><span class="mono" style="color:#8A6A14;">05</span><h3 style="font-size:24px;">Lands in Drive</h3><p style="color:#5E6A5F;">Video, thumbnail, title, description and tags in the channel&apos;s folder. Upload to YouTube.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explainer + Podcast focus -->
+    <section style="background:#0F2A22;color:#FFFCF5;padding:104px 0;">
+      <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:56px;align-items:center;">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <span class="eyebrow" style="color:#E2C465;">Best for explainers and podcasts</span>
+          <h2 style="font-size:50px;line-height:1.06;color:#FFFCF5;">The NotebookLM-style explainer, produced at scale.</h2>
+          <p style="color:#D3D9CF;font-size:18px;">Faceless, research-backed explainer videos are the fastest-growing format on YouTube and the easiest to monetise. OmniTube produces them in Hindi or English, with a matching audio podcast from the same script when you want a second upload for free.</p>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
+            <div class="tick" style="color:#FFFCF5;"><span style="color:#E2C465;">✓</span><span>Explainer 4K · 8–15 minutes · narrated with on-screen visuals</span></div>
+            <div class="tick" style="color:#FFFCF5;"><span style="color:#E2C465;">✓</span><span>Podcast · two AI hosts discuss the same research · MP3 + cover art</span></div>
+            <div class="tick" style="color:#FFFCF5;"><span style="color:#E2C465;">✓</span><span>Shorts 9:16 cut from the explainer&apos;s strongest hook</span></div>
+            <div class="tick" style="color:#FFFCF5;"><span style="color:#E2C465;">✓</span><span>Cinematic, meditation and 8K upscale formats for niche channels</span></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;">
+          <div style="background:rgba(226,196,101,.10);border:1px solid rgba(226,196,101,.25);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px;"><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:600;line-height:1;">18 min</div><div style="color:#BFC9BE;font-size:14px;">average time from Launch to a finished explainer in Drive</div></div>
+          <div style="background:rgba(226,196,101,.10);border:1px solid rgba(226,196,101,.25);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px;"><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:600;line-height:1;">5 / day</div><div style="color:#BFC9BE;font-size:14px;">renders per Gemini Pro account — add accounts to multiply</div></div>
+          <div style="background:rgba(226,196,101,.10);border:1px solid rgba(226,196,101,.25);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px;"><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:600;line-height:1;">2 uploads</div><div style="color:#BFC9BE;font-size:14px;">from every script: the video and its podcast</div></div>
+          <div style="background:rgba(226,196,101,.10);border:1px solid rgba(226,196,101,.25);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px;"><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:600;line-height:1;">4K</div><div style="color:#BFC9BE;font-size:14px;">branded master with your logo and subscribe animation</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's inside -->
+    <section id="inside" style="background:#F4EFE3;padding:104px 0;">
+      <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:56px;align-items:start;">
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <span class="eyebrow">What&apos;s inside</span>
+          <h2 style="font-size:50px;line-height:1.06;">Built for a second income, not a second job.</h2>
+          <p style="color:#5E6A5F;font-size:18px;">Start with one channel. When it earns, clone it, add a second Gemini Pro account, and let quota rotation keep the queue moving around the clock.</p>
+          <a href="#checkout" class="cta" style="align-self:flex-start;margin-top:12px;">Start 7-day free trial</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div class="card" style="flex-direction:row;align-items:flex-start;gap:16px;border-top:1px solid #E2DBC8;"><span class="gold" style="width:10px;height:10px;border-radius:50%;margin-top:9px;flex:none;"></span><div><h3 style="font-size:22px;">Unlimited channels on Agency, five on Creator</h3><p style="color:#5E6A5F;">Each with its own niche, language, branding, Drive folder and daily schedule.</p></div></div>
+          <div class="card" style="flex-direction:row;align-items:flex-start;gap:16px;border-top:1px solid #E2DBC8;"><span class="gold" style="width:10px;height:10px;border-radius:50%;margin-top:9px;flex:none;"></span><div><h3 style="font-size:22px;">Quota rotation across Gemini Pro accounts</h3><p style="color:#5E6A5F;">Five renders a day per account. The studio rotates accounts and resumes paused jobs by itself.</p></div></div>
+          <div class="card" style="flex-direction:row;align-items:flex-start;gap:16px;border-top:1px solid #E2DBC8;"><span class="gold" style="width:10px;height:10px;border-radius:50%;margin-top:9px;flex:none;"></span><div><h3 style="font-size:22px;">Dry-run mode</h3><p style="color:#5E6A5F;">Preview topics, sources and scripts in seconds without spending a render.</p></div></div>
+          <div class="card" style="flex-direction:row;align-items:flex-start;gap:16px;border-top:1px solid #E2DBC8;"><span class="gold" style="width:10px;height:10px;border-radius:50%;margin-top:9px;flex:none;"></span><div><h3 style="font-size:22px;">Manual video drop</h3><p style="color:#5E6A5F;">Have footage already? Drop it in — 4K/8K AI upscale, branding, straight to Drive.</p></div></div>
+          <div class="card" style="flex-direction:row;align-items:flex-start;gap:16px;border-top:1px solid #E2DBC8;"><span class="gold" style="width:10px;height:10px;border-radius:50%;margin-top:9px;flex:none;"></span><div><h3 style="font-size:22px;">One-file backup and restore</h3><p style="color:#5E6A5F;">Export every channel, prompt and setting as a single .omni archive. Move to a new laptop in a minute.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" style="padding:104px 0;">
+      <div class="wrap" style="display:flex;flex-direction:column;gap:40px;">
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;">
+          <div style="display:flex;flex-direction:column;gap:12px;max-width:640px;">
+            <span class="eyebrow">Launch pricing · <span id="pricing-geo-badge">USD baseline</span></span>
+            <h2 style="font-size:50px;line-height:1.06;">Less than one sponsored video a month.</h2>
+            <p style="color:#5E6A5F;font-size:18px;">Every plan starts with a 7-day free trial. Your GPU is the render farm, so there are no per-video fees.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+            <select id="pricing-country-select" class="region-select" style="background:#FFFCF5;color:#0F2A22;border-color:#D8C27A;" onchange="setCountryOverride(this.value)" aria-label="Pricing currency country">
+              <option value="AUTO">Auto-detect (IP)</option>
+              <option value="IN">India (INR)</option>
+              <option value="US">United States (USD)</option>
+              <option value="GB">United Kingdom (GBP)</option>
+              <option value="DE">Europe (EUR)</option>
+              <option value="CA">Canada (CAD)</option>
+              <option value="AU">Australia (AUD)</option>
+              <option value="AE">UAE (AED)</option>
+              <option value="SG">Singapore (SGD)</option>
+              <option value="JP">Japan (JPY)</option>
+              <option value="BR">Brazil (BRL)</option>
+              <option value="ID">Indonesia (IDR)</option>
+              <option value="PH">Philippines (PHP)</option>
+              <option value="NG">Nigeria (NGN)</option>
+              <option value="PK">Pakistan (PKR)</option>
+              <option value="BD">Bangladesh (BDT)</option>
+            </select>
+            <div style="display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:#E8E1CE;" role="group" aria-label="Billing interval">
+              <button type="button" class="seg on" id="btn-billing-mo" onclick="setYearly(false)">Monthly</button>
+              <button type="button" class="seg" id="btn-billing-yr" onclick="setYearly(true)">Yearly · 2 months free</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="pricing-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px;align-items:stretch;">
+          <!-- Populated cleanly via plain JS matching Monthly/Yearly state -->
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:#0F2A22;color:#FFFCF5;border-radius:18px;padding:22px 28px;">
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <span class="eyebrow" style="color:#E2C465;">Founding member offer</span>
+            <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600;">The first 500 subscribers keep launch pricing for life — even when plans go up.</span>
+          </div>
+          <div class="mono" style="color:#E2C465;">Lock-in applies to Creator and Agency, monthly or yearly</div>
+        </div>
+
+        <p style="color:#5E6A5F;font-size:14px;">Trial starts when you activate your license key; your card is charged on day 8 unless you cancel from Manage billing. Cancel any time — your key stays valid to the end of the paid period. Gemini Pro (Google AI Pro) is billed separately by Google.</p>
+      </div>
+    </section>
+
+    <!-- Download & license -->
+    <section id="download" style="background:#F4EFE3;padding:104px 0;">
+      <div class="wrap" style="display:flex;flex-direction:column;gap:44px;">
+        <div style="display:flex;flex-direction:column;gap:12px;max-width:680px;">
+          <span class="eyebrow">Download &amp; activate</span>
+          <h2 style="font-size:50px;line-height:1.06;">Installed and rendering in under ten minutes.</h2>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px;">
+          <div class="card"><span class="mono" style="color:#8A6A14;">Step 1</span><h3 style="font-size:26px;">Download the Windows installer</h3><p style="color:#5E6A5F;">One .exe, 480 MB, signed. FFmpeg, NVENC drivers hook-up and yt-dlp are bundled — nothing else to install.</p><a href="#checkout" class="cta" style="align-self:flex-start;height:48px;font-size:15px;margin-top:8px;">Download OmniTube-Studio-Setup.exe</a></div>
+          <div class="card"><span class="mono" style="color:#8A6A14;">Step 2</span><h3 style="font-size:26px;">Paste your license key</h3><p style="color:#5E6A5F;">Your key arrives by email the moment the trial starts. The app verifies it daily and works offline for up to 7 days between checks.</p><div class="mono" style="background:#0F2A22;color:#E2C465;border-radius:10px;padding:12px 14px;letter-spacing:.1em;">OMNI-7K2Q-9ZPA-4MDL-X3VC</div></div>
+          <div class="card"><span class="mono" style="color:#8A6A14;">Step 3</span><h3 style="font-size:26px;">Sign in to Gemini Pro and Drive</h3><p style="color:#5E6A5F;">Connect your Google AI Pro account and your Google Drive. Add a channel, hit Launch. Your first explainer lands in Drive in about 18 minutes.</p></div>
+        </div>
+        <div class="card" style="flex-direction:row;flex-wrap:wrap;gap:24px;align-items:center;">
+          <div style="flex:1 1 280px;"><h3 style="font-size:24px;">What you need</h3><p style="color:#5E6A5F;">Checked automatically on first launch.</p></div>
+          <div style="flex:2 1 480px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;">
+            <div class="tick"><span>✓</span><span>Windows 10 / 11, 64-bit</span></div>
+            <div class="tick"><span>✓</span><span>NVIDIA GPU, 8 GB VRAM recommended</span></div>
+            <div class="tick"><span>✓</span><span>Google AI Pro subscription (Gemini Pro) for NotebookLM video generation</span></div>
+            <div class="tick"><span>✓</span><span>Google Drive with 15 GB free</span></div>
+            <div class="tick"><span>✓</span><span>50 GB local disk for renders</span></div>
+            <div class="tick"><span>✓</span><span>A YouTube channel to upload to</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="padding:104px 0;">
+      <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:56px;">
+        <div style="display:flex;flex-direction:column;gap:12px;"><span class="eyebrow">FAQ</span><h2 style="font-size:50px;line-height:1.06;">Honest answers.</h2></div>
+        <div style="display:flex;flex-direction:column;">
+          <div class="faq" style="border-top:0;"><h3 style="font-size:22px;">Is it really end to end automated?</h3><p style="color:#5E6A5F;">From topic to a branded 4K file in your Drive, yes. The last step — uploading to YouTube — you do yourself from Drive, or wire up your own automation; every video ships with a title, description, tags and thumbnail ready to paste.</p></div>
+          <div class="faq"><h3 style="font-size:22px;">Why do I need Gemini Pro?</h3><p style="color:#5E6A5F;">Google AI Pro unlocks NotebookLM video and audio generation, which is what makes OmniTube&apos;s explainers and podcasts look and sound the way they do. One account renders about five videos a day; Creator and Agency rotate across several.</p></div>
+          <div class="faq"><h3 style="font-size:22px;">Does it run while the laptop is closed?</h3><p style="color:#5E6A5F;">It runs while the laptop is on, as a background service. Sleep pauses the job and it resumes exactly where it stopped. Most members run it overnight on power.</p></div>
+          <div class="faq"><h3 style="font-size:22px;">How does the license work?</h3><p style="color:#5E6A5F;">One key per subscription, tied to one PC (three on Agency). Moving to a new laptop takes one click in the License screen. When a subscription lapses, the app keeps your channels and settings and simply stops rendering until you renew.</p></div>
+          <div class="faq"><h3 style="font-size:22px;">Will YouTube monetise AI videos?</h3><p style="color:#5E6A5F;">Channels in the Partner Program earn on these videos today; YouTube asks that altered or synthetic content be labelled, and OmniTube adds that flag to every video&apos;s metadata. Monetisation still depends on your channel meeting YouTube&apos;s policies.</p></div>
+          <div class="faq"><h3 style="font-size:22px;">Can I cancel?</h3><p style="color:#5E6A5F;">Any time, from Manage billing inside the app or from the email receipt. Cancel during the 7-day trial and you are never charged.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="checkout" style="background:#081F19;color:#FFFCF5;padding:104px 0;">
+      <div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px;">
+        <span class="eyebrow" style="color:#E2C465;">Founding member pricing · first 500 seats</span>
+        <h2 style="font-size:54px;line-height:1.06;max-width:760px;color:#FFFCF5;">Your first channel could be rendering tonight.</h2>
+        <p style="color:#D3D9CF;font-size:18px;max-width:560px;">Download, paste your key, add one channel, hit Launch. Scale when it earns.</p>
+        <a href="#download" class="cta" onclick="event.preventDefault(); openTrialModal('Creator');">Start 7-day free trial</a>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;color:#9AA69C;font-size:14px;margin-top:32px;">
+          <span>© 2026 OmniTube Studio</span>
+          <a href="#faq" style="color:#9AA69C;">Terms</a>
+          <a href="#faq" style="color:#9AA69C;">Privacy</a>
+          <a href="#faq" style="color:#9AA69C;">Support</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="site-trial-modal" style="display:none;position:fixed;inset:0;background:rgba(8,31,25,.66);z-index:100;align-items:center;justify-content:center;padding:16px;" role="dialog" aria-modal="true" aria-labelledby="trial-modal-title" onclick="if(event.target===this) closeTrialModal()">
+      <div style="background:#FFFCF5;color:#121E18;border:1px solid #E2DBC8;border-top:2px solid #C9A43A;border-radius:18px;max-width:520px;width:100%;padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 24px 60px rgba(8,31,25,.35);">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+          <h3 id="trial-modal-title" style="font-size:28px;">Start your 7-day free trial</h3>
+          <button type="button" id="trial-modal-close" onclick="closeTrialModal()" aria-label="Close dialog" style="border:1px solid #E2DBC8;background:transparent;border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:18px;">&times;</button>
+        </div>
+        <p id="trial-modal-plan-desc" style="color:#5E6A5F;font-size:15px;">Selected plan: <strong>Creator</strong> · 7-day free trial, card required. Your instant <code>OMNI-...</code> key unlocks the Windows app immediately.</p>
+        <div style="background:#F7F2E7;border:1px solid #E2DBC8;border-radius:12px;padding:14px;font-size:14px;display:flex;flex-direction:column;gap:6px;">
+          <div><strong>1.</strong> Choose Starter, Creator, or Agency and complete signup.</div>
+          <div><strong>2.</strong> Open <strong>OmniTube Studio AI</strong> on Windows → <strong>License &amp; subscription</strong>.</div>
+          <div><strong>3.</strong> Paste your <code>OMNI-XXXX-XXXX-XXXX-XXXX</code> key and start rendering.</div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:4px;">
+          <a href="#pricing" onclick="closeTrialModal()" style="padding:10px 16px;border-radius:999px;border:1px solid #D9D1BC;font-weight:600;color:#121E18;">Compare plans</a>
+          <a href="#faq" onclick="closeTrialModal()" class="cta" style="padding:10px 20px;font-size:14px;">Read trial &amp; billing FAQ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let yearly = false;
+    let currentCountry = 'US';
+    let detectedSourceLabel = 'Default (USD)';
+
+    const PLANS = [
+      { name: 'Starter', tagline: 'One channel, one Gemini Pro account.', mo: 19, channels: '1 channel', videos: '5 videos a day', accounts: '1 Gemini Pro account', extra: 'Explainer, Cinematic and Shorts formats', pcs: '1 PC', popular: false },
+      { name: 'Creator', tagline: 'Five channels, quota rotation, podcasts.', mo: 49, channels: '5 channels', videos: '25 videos a day', accounts: '3 Gemini Pro accounts, auto-rotated', extra: 'All 6 formats incl. Podcast · Trend AI · Dry run', pcs: '1 PC', popular: true },
+      { name: 'Agency', tagline: 'Unlimited channels for studios and teams.', mo: 99, channels: 'Unlimited channels', videos: 'Unlimited videos', accounts: 'Unlimited Gemini Pro accounts', extra: 'Everything in Creator · 8K upscale · onboarding call', pcs: '3 PCs', popular: false }
+    ];
+
+    // Country-specific transparent local pricing (matches India 1599/3999/7999 and USD 19/49/99 baseline)
+    const EURO_CODES = new Set(['DE','FR','ES','IT','NL','BE','AT','IE','PT','FI','GR','LU','MT','SK','SI','EE','LV','LT','CY','HR']);
+    const COUNTRY_PRICING = {
+      US: { name: 'United States', currency: 'USD', symbol: '$', locale: 'en-US', prices: { Starter: 19, Creator: 49, Agency: 99 } },
+      IN: { name: 'India', currency: 'INR', symbol: '₹', locale: 'en-IN', prices: { Starter: 1599, Creator: 3999, Agency: 7999 } },
+      GB: { name: 'United Kingdom', currency: 'GBP', symbol: '£', locale: 'en-GB', prices: { Starter: 15, Creator: 39, Agency: 79 } },
+      EU: { name: 'Europe', currency: 'EUR', symbol: '€', locale: 'en-IE', prices: { Starter: 18, Creator: 45, Agency: 89 } },
+      CA: { name: 'Canada', currency: 'CAD', symbol: 'CA$', locale: 'en-CA', prices: { Starter: 26, Creator: 68, Agency: 135 } },
+      AU: { name: 'Australia', currency: 'AUD', symbol: 'A$', locale: 'en-AU', prices: { Starter: 29, Creator: 75, Agency: 149 } },
+      AE: { name: 'UAE', currency: 'AED', symbol: 'AED ', locale: 'en-AE', prices: { Starter: 69, Creator: 179, Agency: 365 } },
+      SG: { name: 'Singapore', currency: 'SGD', symbol: 'S$', locale: 'en-SG', prices: { Starter: 25, Creator: 65, Agency: 129 } },
+      JP: { name: 'Japan', currency: 'JPY', symbol: '¥', locale: 'ja-JP', prices: { Starter: 2900, Creator: 7400, Agency: 14900 } },
+      BR: { name: 'Brazil', currency: 'BRL', symbol: 'R$', locale: 'pt-BR', prices: { Starter: 99, Creator: 249, Agency: 499 } },
+      ID: { name: 'Indonesia', currency: 'IDR', symbol: 'Rp ', locale: 'id-ID', prices: { Starter: 299000, Creator: 769000, Agency: 1550000 } },
+      PH: { name: 'Philippines', currency: 'PHP', symbol: '₱', locale: 'en-PH', prices: { Starter: 1090, Creator: 2790, Agency: 5590 } },
+      NG: { name: 'Nigeria', currency: 'NGN', symbol: '₦', locale: 'en-NG', prices: { Starter: 24900, Creator: 64900, Agency: 129900 } },
+      PK: { name: 'Pakistan', currency: 'PKR', symbol: 'Rs ', locale: 'en-PK', prices: { Starter: 5290, Creator: 13590, Agency: 27490 } },
+      BD: { name: 'Bangladesh', currency: 'BDT', symbol: '৳', locale: 'en-BD', prices: { Starter: 2190, Creator: 5690, Agency: 11490 } },
+    };
+
+    function getRegionSpec(code) {
+      const cc = String(code || 'US').toUpperCase();
+      if (EURO_CODES.has(cc)) return COUNTRY_PRICING.EU;
+      return COUNTRY_PRICING[cc] || COUNTRY_PRICING.US;
+    }
+
+    function formatPrice(amount, spec) {
+      return spec.symbol + Math.round(amount).toLocaleString(spec.locale || 'en-US');
+    }
+
+    function getLocalizedPlanAmounts(plan) {
+      const spec = getRegionSpec(currentCountry);
+      const baseMo = spec.prices[plan.name] || plan.mo;
+      const shownMo = yearly ? Math.round((baseMo * 10) / 12) : baseMo;
+      const annualTotal = baseMo * 10;
+      const usdShownMo = yearly ? Math.round((plan.mo * 10) / 12) : plan.mo;
+      return { spec, baseMo, shownMo, annualTotal, usdShownMo };
+    }
+
+    let _lastFocusedBeforeModal = null;
+
+    function updateGeoLabels() {
+      const spec = getRegionSpec(currentCountry);
+      const badge = document.getElementById('pricing-geo-badge');
+      const selPricing = document.getElementById('pricing-country-select');
+      if (badge) badge.textContent = detectedSourceLabel + ' · ' + spec.name + ' (' + spec.currency + ')';
+      const targetVal = COUNTRY_PRICING[currentCountry] ? currentCountry : (EURO_CODES.has(currentCountry) ? 'DE' : 'US');
+      if (selPricing && (selPricing.value !== 'AUTO' || detectedSourceLabel === 'Region parameter')) {
+        selPricing.value = targetVal;
+      }
+    }
+
+    function renderPricing() {
+      updateGeoLabels();
+      const grid = document.getElementById('pricing-cards-grid');
+      if (!grid) return;
+      grid.innerHTML = PLANS.map(p => {
+        const { spec, shownMo, annualTotal, usdShownMo } = getLocalizedPlanAmounts(p);
+        const headlinePrice = formatPrice(shownMo, spec);
+        const subLine = spec.currency === 'USD'
+          ? (yearly ? ('billed $' + (p.mo * 10) + ' a year') : 'billed monthly · cancel anytime')
+          : ('≈ $' + usdShownMo + ' USD / mo · ' + (yearly ? ('billed ' + formatPrice(annualTotal, spec) + ' a year') : 'billed monthly'));
+        const border = p.popular ? '#C9A43A' : '#E2DBC8';
+        const shadow = p.popular ? '0 0 0 3px rgba(201,164,58,.28), 0 24px 60px rgba(15,42,34,.12)' : 'none';
+        const btnBg = p.popular ? '#C9A43A' : '#0F2A22';
+        const btnFg = p.popular ? '#0F2A22' : '#E2C465';
+        return `
+          <div class="card" style="gap:20px;border-color:${border};box-shadow:${shadow};position:relative;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+              <h3 style="font-size:30px;">${p.name}</h3>
+              ${p.popular ? '<span class="gold" style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#0F2A22;padding:5px 12px;border-radius:999px;">Most popular</span>' : ''}
+            </div>
+            <p style="color:#5E6A5F;">${p.tagline}</p>
+            <div style="display:flex;flex-direction:column;gap:4px;">
+              <div style="display:flex;align-items:baseline;gap:6px;"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;line-height:1;">${headlinePrice}</span><span style="color:#5E6A5F;">/ month</span></div>
+              <div style="color:#5E6A5F;font-size:14px;">${subLine}</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div class="tick"><span>✓</span><span>${p.channels}</span></div>
+              <div class="tick"><span>✓</span><span>${p.videos}</span></div>
+              <div class="tick"><span>✓</span><span>${p.accounts}</span></div>
+              <div class="tick"><span>✓</span><span>${p.extra}</span></div>
+              <div class="tick"><span>✓</span><span>${p.pcs}</span></div>
+            </div>
+            <a href="#checkout" onclick="event.preventDefault(); openTrialModal('${p.name}');" class="cta" style="margin-top:auto;background:${btnBg};color:${btnFg};">Start free trial</a>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openTrialModal(planName) {
+      _lastFocusedBeforeModal = document.activeElement;
+      const m = document.getElementById('site-trial-modal');
+      const desc = document.getElementById('trial-modal-plan-desc');
+      const plan = PLANS.find(p => p.name === planName) || PLANS[1];
+      const { spec, shownMo, annualTotal } = getLocalizedPlanAmounts(plan);
+      if (desc) {
+        const billLabel = yearly
+          ? (formatPrice(shownMo, spec) + '/mo billed ' + formatPrice(annualTotal, spec) + '/yr')
+          : (formatPrice(shownMo, spec) + '/mo billed monthly');
+        desc.innerHTML = 'Selected plan: <strong>' + plan.name + '</strong> (' + spec.name + ' · ' + billLabel + ') &middot; 7-day free trial, card required. Cancel before day 8 and you are never charged.';
+      }
+      if (m) {
+        m.style.display = 'flex';
+        const closeBtn = document.getElementById('trial-modal-close');
+        if (closeBtn) closeBtn.focus();
+      }
+    }
+
+    function closeTrialModal() {
+      const m = document.getElementById('site-trial-modal');
+      if (m && m.style.display !== 'none') {
+        m.style.display = 'none';
+        if (_lastFocusedBeforeModal && typeof _lastFocusedBeforeModal.focus === 'function') {
+          _lastFocusedBeforeModal.focus();
+        }
+        _lastFocusedBeforeModal = null;
+      }
+    }
+
+    window.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeTrialModal();
+    });
+
+    function setYearly(val) {
+      yearly = Boolean(val);
+      document.getElementById('btn-billing-mo').classList.toggle('on', !yearly);
+      document.getElementById('btn-billing-yr').classList.toggle('on', yearly);
+      renderPricing();
+    }
+
+    function setCountryOverride(val) {
+      if (val === 'AUTO') {
+        const selPricing = document.getElementById('pricing-country-select');
+        if (selPricing) selPricing.value = 'AUTO';
+        detectVisitorCountry(true);
+        return;
+      }
+      currentCountry = String(val || 'US').toUpperCase();
+      detectedSourceLabel = 'Selected region';
+      const selPricing = document.getElementById('pricing-country-select');
+      if (selPricing) selPricing.value = val;
+      renderPricing();
+    }
+
+    function inferCountryFromBrowserTimezone() {
+      try {
+        const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '').toLowerCase();
+        if (tz.includes('kolkata') || tz.includes('calcutta')) return 'IN';
+        if (tz.includes('london')) return 'GB';
+        if (tz.includes('dubai')) return 'AE';
+        if (tz.includes('singapore')) return 'SG';
+        if (tz.includes('tokyo')) return 'JP';
+        if (tz.includes('jakarta')) return 'ID';
+        if (tz.includes('manila')) return 'PH';
+        if (tz.includes('karachi')) return 'PK';
+        if (tz.includes('dhaka')) return 'BD';
+        if (tz.includes('lagos')) return 'NG';
+        if (tz.includes('sao_paulo')) return 'BR';
+        if (tz.startsWith('australia/')) return 'AU';
+        if (tz.includes('toronto') || tz.includes('vancouver') || tz.includes('edmonton')) return 'CA';
+        if (tz.startsWith('europe/')) return 'DE';
+      } catch (_) {}
+      return 'US';
+    }
+
+    async function fetchGeoWithTimeout(url, timeoutMs) {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+      try {
+        const res = await fetch(url, { signal: ctrl.signal });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch (_) {
+        return null;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function detectVisitorCountry(forceNetwork = false) {
+      const params = new URLSearchParams(window.location.search);
+      const qCountry = (params.get('country') || '').trim().toUpperCase();
+      if (!forceNetwork && qCountry) {
+        currentCountry = qCountry;
+        detectedSourceLabel = 'Region parameter';
+        renderPricing();
+        return;
+      }
+
+      if (!forceNetwork) {
+        try {
+          const cached = (sessionStorage.getItem('omnitube_geo_country') || '').trim().toUpperCase();
+          if (cached) {
+            currentCountry = cached;
+            detectedSourceLabel = 'Detected via IP';
+            renderPricing();
+            return;
+          }
+        } catch (_) {}
+      }
+
+      // Apply timezone guess immediately so UI renders fast before network completes
+      currentCountry = inferCountryFromBrowserTimezone();
+      detectedSourceLabel = 'Estimated region';
+      renderPricing();
+
+      const applyDetected = (code) => {
+        const upper = String(code || '').trim().toUpperCase();
+        if (!upper) return false;
+        currentCountry = upper;
+        detectedSourceLabel = 'Detected via IP';
+        try { sessionStorage.setItem('omnitube_geo_country', upper); } catch (_) {}
+        renderPricing();
+        return true;
+      };
+
+      // Upgrade with live IP geolocation cascade
+      const p1 = await fetchGeoWithTimeout('https://ipapi.co/json/', 3000);
+      if (applyDetected(p1 && (p1.country_code || p1.country))) return;
+
+      const p2 = await fetchGeoWithTimeout('https://get.geojs.io/v1/ip/country.json', 3000);
+      if (applyDetected(p2 && p2.country)) return;
+
+      const p3 = await fetchGeoWithTimeout('https://api.country.is/', 3000);
+      applyDetected(p3 && p3.country);
+    }
+
+    renderPricing();
+    detectVisitorCountry();
+  </script>
+</body>
+</html>
